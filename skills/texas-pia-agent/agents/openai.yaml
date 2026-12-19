@@ -1,0 +1,4 @@
+interface:
+  display_name: "Texas PIA Agent"
+  short_description: "Draft and review Texas public-records requests"
+  default_prompt: "Use $texas-pia-agent to help me draft a focused Texas public-records request and identify the facts and deadlines I need to verify."

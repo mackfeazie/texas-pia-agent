@@ -1,0 +1,45 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "texas-pia-agent",
+  "version": "1.1.0-beta.1",
+  "description": "Draft and review Texas Public Information Act requests, costs, deadlines, agency replies, and records releases with human review.",
+  "author": {
+    "name": "Arclight Action",
+    "url": "https://www.arclightaction.com/agents"
+  },
+  "homepage": "https://www.arclightaction.com/agents/skills/texas-pia-agent",
+  "repository": "https://github.com/mackfeazie/texas-pia-agent",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "texas",
+    "public-records",
+    "public-information-act",
+    "civic-accountability"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Texas PIA Agent",
+        "shortDescription": "Texas public-records workflows",
+        "longDescription": "Help draft focused Texas Public Information Act requests, organize deadlines with explicit assumptions, review cost estimates and agency replies, and check released files against numbered request items. Designed for residents, journalists, researchers, and civic organizations. A person reviews and sends all external communications. This public beta includes templates and legal reference notes; it is not legal advice, a comprehensive legal audit, or a promise of automatic reminders. Federal FOIA requests are routed elsewhere.",
+        "developerName": "Arclight Action",
+        "category": "Productivity",
+        "capabilities": [
+          "Draft Texas records requests",
+          "Review agency replies and estimates",
+          "Check records releases"
+        ],
+        "websiteURL": "https://www.arclightaction.com/agents/skills/texas-pia-agent",
+        "supportURL": "https://github.com/mackfeazie/texas-pia-agent/issues",
+        "privacyPolicyURL": "https://www.arclightaction.com/privacy",
+        "termsOfServiceURL": "https://www.arclightaction.com/terms",
+        "defaultPrompt": [
+          "Draft a focused Texas public-records request for the reports required by a city contract.",
+          "Review this agency estimate and identify the response deadlines and missing inputs."
+        ],
+        "logo": "./assets/logo.png",
+        "composerIcon": "./assets/logo.png"
+      }
+    }
+  }
+}
