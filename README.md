@@ -4,9 +4,9 @@ An Agents of Change resource from Arclight Action for people using AI to work wi
 
 The skill helps an assistant check public sources, draft focused requests for existing records, organize deadlines, review estimates, answer agency correspondence, and compare released files with the original request. A person reviews and sends every request, payment, consent, complaint, and other external communication.
 
-**Public beta:** source version 1.1, distribution `1.1.0-beta.1`, released December 19, 2026.
+**Public beta:** source version 1.1, distribution `1.1.0-beta.2`, released December 19, 2026.
 
-**[Read the guide](https://www.arclightaction.com/agents/skills/texas-pia-agent) · [Download and release notes](https://github.com/mackfeazie/texas-pia-agent/releases/tag/v1.1.0-beta.1) · [Installation](INSTALL.md)**
+**[Read the guide](https://www.arclightaction.com/agents/skills/texas-pia-agent) · [Download and release notes](https://github.com/mackfeazie/texas-pia-agent/releases/tag/v1.1.0-beta.2) · [Installation](INSTALL.md)**
 
 ## What is included
 
@@ -20,12 +20,12 @@ The skill helps an assistant check public sources, draft focused requests for ex
 
 ## Choose a download
 
-The [release](https://github.com/mackfeazie/texas-pia-agent/releases/tag/v1.1.0-beta.1) includes:
+The [release](https://github.com/mackfeazie/texas-pia-agent/releases/tag/v1.1.0-beta.2) includes:
 
 | File | Use |
 |---|---|
 | `texas-pia-agent-1.1.zip` | Standard skill folder, including references and attribution; upload to Claude's supported skill interface or extract for a skill-capable assistant. |
-| `texas-pia-agent-openai-1.1.zip` | Skills-only OpenAI plugin package. Prepared for local testing and directory submission; not an approved public directory listing. |
+| `texas-pia-agent-openai-1.1-beta.2.zip` | Skills-only OpenAI plugin package. Prepared for local testing and directory submission; not an approved public directory listing. |
 | `texas-pia-agent-reading-copy-1.1.md` | Combined reading copy for an assistant that accepts Markdown attachments. This does not provide native skill activation or scheduled reminders. |
 | `SHA256SUMS.txt` | Checksums for these release files. |
 

@@ -22,7 +22,7 @@ Extract the complete folder into `.agents/skills/` in your project, or `~/.agent
 
 ## ChatGPT
 
-Where your account and workspace support uploaded skills, use Plugins → Skills → Add → Upload from your computer and follow its current format requirements. Availability differs by product and workspace. The separate `texas-pia-agent-openai-1.1.zip` is a plugin package, not an approved directory entry; plugin submission and review are a separate process.
+Where your account and workspace support uploaded skills, use Plugins → Skills → Add → Upload from your computer and follow its current format requirements. Availability differs by product and workspace. The separate `texas-pia-agent-openai-1.1-beta.2.zip` is a plugin package, not an approved directory entry; plugin submission and review are a separate process.
 
 [ChatGPT skills guide](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) · [OpenAI plugin submission](https://developers.openai.com/plugins/deploy/submission)
 
